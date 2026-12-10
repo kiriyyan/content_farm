@@ -1,0 +1,13 @@
+{
+ "fps": 60,
+ "detected_changes": 189,
+ "planned_cuts": 119,
+ "err_frames_mean": 1.2,
+ "err_frames_max": 11.0,
+ "within_1_frame": 79,
+ "within_2_frames": 90,
+ "drop_err_mean_frames": 1.58,
+ "nondrop_err_mean_frames": 0.21,
+ "drop_cut_to_kick_ms_mean": 5.9,
+ "drop_cut_to_kick_ms_max": 82.2
+}

@@ -1,0 +1,25 @@
+# локальные бинарники и медиа — в репозиторий не попадают
+tools/
+inbox/
+work/
+out/
+
+# видео и звук
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.flac
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# система
+Thumbs.db
+desktop.ini
